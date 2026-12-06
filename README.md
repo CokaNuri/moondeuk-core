@@ -6,9 +6,14 @@
 - App Store: https://apps.apple.com/kr/app/id6805761197
 - Google Play: https://play.google.com/store/apps/details?id=kr.moondeuk.app
 
-백엔드 저장소(Java · Spring Boot)는 3인 팀의 비공개 저장소라, 운영하면서 풀었던 문제와 직접 닿아 있는 코드만 골라 옮겼습니다. 팀이 함께 작성한 코드이며, 원래 패키지 경로를 그대로 두었습니다. 일부만 옮겼기 때문에 이 저장소만으로는 빌드되지 않습니다.
+<p>
+  <img src="docs/upload.png" width="200" alt="학습 자료 업로드">
+  <img src="docs/lockscreen.png" width="200" alt="잠금화면 퀴즈">
+  <img src="docs/home.png" width="200" alt="홈 화면">
+  <img src="docs/report.png" width="200" alt="학습 리포트">
+</p>
 
-## 무엇이 들어 있나
+백엔드 저장소(Java · Spring Boot)는 3인 팀의 비공개 저장소라, 운영하면서 풀었던 문제와 직접 닿아 있는 코드만 골라 옮겼습니다. 팀이 함께 작성한 코드이며, 원래 패키지 경로를 그대로 두었습니다. 일부만 옮겼기 때문에 이 저장소만으로는 빌드되지 않습니다.
 
 경로는 모두 `src/main/java/kr/moondeuk/api/` 아래입니다.
 
